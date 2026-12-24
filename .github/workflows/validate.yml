@@ -6,11 +6,10 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: file checkout step
-              uses: checkout/actions@v4
+              uses: actions/checkout@v4
 
             - name: validate html file existance
               run: test -f index.html
 
             - name: validate js file existance
               run: test -f script.js
-              
