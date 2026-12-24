@@ -13,3 +13,6 @@ jobs:
 
             - name: validate js file existance
               run: test -f script.js
+            
+            - name: validate js file existance
+              run: node --check script.js
