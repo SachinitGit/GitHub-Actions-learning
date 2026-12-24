@@ -1,0 +1,14 @@
+name: Second workflow
+on: push
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - name: "welcome"
+              run: echo "Welcome to all of you"
+    test:
+        runs-on: ubuntu-latest
+        steps:
+            - name: "Bye"
+              run: echo "Love you all"
