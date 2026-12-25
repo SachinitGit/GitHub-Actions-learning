@@ -1,9 +1,9 @@
 name: Sequetial Jobs
-on: push
-    #workflow_run:
-    #    workflows: [First Workflow]
-    #    types:
-    #        - completed
+on:
+    workflow_run:
+        workflows: [First Workflow]
+        types:
+            - completed
 
 jobs:
     build:
