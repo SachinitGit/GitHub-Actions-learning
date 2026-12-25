@@ -10,4 +10,4 @@ jobs:
       - name: Bye Github Actions
         run: echo "Bye bye bye"
       - name: trying to fail this job
-        run: exit 1
+        run: exit 0
