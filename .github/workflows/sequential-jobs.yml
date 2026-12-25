@@ -1,0 +1,22 @@
+name: Sequetial Jobs
+on: push
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - name: repository checkout
+              run: actions/checkout@v4
+
+    test:
+        runs-on: ubuntu-latest
+        steps:
+            - name: validate html file
+              run: test -f index.html
+
+    deploy:
+        needs: [build, test]
+        runs-on: ubuntu-latest
+        steps:
+            - name: validate html file
+              run: test -f index.html
